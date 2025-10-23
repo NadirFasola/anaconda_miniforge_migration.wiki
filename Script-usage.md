@@ -1,4 +1,4 @@
-# Usage — Quick Start (Anaconda → Miniforge)
+# Quick Start (Anaconda → Miniforge)
 
 Questo è il **TL;DR** per usare gli script della cartella `scripts/`.
 **Esegui sempre prima una prova a secco**.
